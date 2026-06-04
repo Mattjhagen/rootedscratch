@@ -45,3 +45,4 @@ We used **Zustand** + **AsyncStorage** for `plansStore.ts`, ensuring that your r
 - Implement **Push Notifications** to remind users of their daily readings.
 - Add **Search** functionality for the offline Bible.
 - Expand the **Verse of the Day** list to a full 365-day set.
+# rootedscratch
