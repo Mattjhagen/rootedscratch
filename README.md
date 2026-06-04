@@ -46,3 +46,4 @@ We used **Zustand** + **AsyncStorage** for `plansStore.ts`, ensuring that your r
 - Add **Search** functionality for the offline Bible.
 - Expand the **Verse of the Day** list to a full 365-day set.
 # rootedscratch
+# rootedscratch
